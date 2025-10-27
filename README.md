@@ -1,7 +1,5 @@
 # Desafio Final | Front-end
 
-Após alguns meses trabalhando em projetos mais simples, você foi designado pelo seu Tech Lead para desenvolver uma aplicação que será apresentada a um cliente muito importante.
-
 Para o seu desenvolvimento foi liberado o layout que você pode encontrar no seguinte [link](https://www.figma.com/design/FIsW7dBsbT3KEcCp3YQzpD/Dashboard-de-Finan%C3%A7as?node-id=0-1&t=RrPCXc5yzGiQsXDq-1).
 
 Além disso, você pode acessar o mapa mental com o mapeamento das funcionalidades clicando no seguinte [link](https://miro.com/app/board/uXjVK276e5M=/?share_link_id=127348879258).
